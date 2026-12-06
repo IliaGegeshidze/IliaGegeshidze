@@ -1,5 +1,5 @@
-<h1 align="center">👋 Hi, I'm Ilia Gegeshidze</h1>
-<h3 align="center">🚀 Front-End Developer & Aspiring Full-Stack / AI Engineer from Georgia</h3>
+<h1 align="center"> Hi, I'm Ilia Gegeshidze</h1>
+<h3 align="center"> front-End Developer & Aspiring Full-Stack / AI Engineer from Georgia</h3>
 
 <p align="center">
   Passionate about building scalable web applications, modern user interfaces, and exploring artificial intelligence. Always eager to learn, write clean code, and turn complex problems into elegant solutions.
@@ -7,7 +7,7 @@
 
 ---
 
-### 🛠️ Tech Stack & Skills
+###  Tech Stack & Skills
 
 <p align="left">
   <!-- HTML5 -->
@@ -54,7 +54,7 @@
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=IliaGegeshidze&show_icons=true&theme=radical&hide_border=true&bg_color=161b22" alt="Ilia's GitHub Stats" />
@@ -62,5 +62,5 @@
 
 ---
 
-### 📫 Connect with me:
+###  Connect with me:
 - **Email:** gegeshidzeilia4@gmail.com
