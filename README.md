@@ -54,13 +54,5 @@
 
 ---
 
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IliaGegeshidze&show_icons=true&theme=radical&hide_border=true&bg_color=161b22" alt="Ilia's GitHub Stats" />
-</p>
-
----
-
 ###  Connect with me:
 - **Email:** gegeshidzeilia4@gmail.com
