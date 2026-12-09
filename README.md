@@ -1,3 +1,12 @@
+<h1 align="center"> Hi, I'm Ilia Gegeshidze</h1>
+<h3 align="center"> front-End Developer & Aspiring Full-Stack / AI Engineer from Georgia</h3>
+
+<p align="center">
+  Passionate about building scalable web applications, modern user interfaces, and exploring artificial intelligence. Always eager to learn, write clean code, and turn complex problems into elegant solutions.
+</p>
+
+---
+
 ### Tech Stack & Skills
 
 **Languages & Markup**
