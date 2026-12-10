@@ -1,8 +1,16 @@
-<h1 align="center"> Hi, I'm Ilia Gegeshidze</h1>
-<h3 align="center"> front-End Developer & Aspiring Full-Stack / AI Engineer from Georgia</h3>
+<h1 align="center">Hi, I'm Ilia Gegeshidze</h1>
+<h3 align="center">Front-End Developer & Aspiring Full-Stack / AI Engineer from Georgia</h3>
 
 <p align="center">
   Passionate about building scalable web applications, modern user interfaces, and exploring artificial intelligence. Always eager to learn, write clean code, and turn complex problems into elegant solutions.
+</p>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" alt="LinkedIn" />
+  <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/ilia-gegeshidze-aa88503b8/" target="_blank">linkedin.com/in/ilia-gegeshidze-aa88503b8</a>
+  &nbsp;|&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="18" height="18" alt="Gmail" />
+  <b>Gmail:</b> <a href="mailto:gegeshidzeilia4@gmail.com">gegeshidzeilia4@gmail.com</a>
 </p>
 
 ---
@@ -52,14 +60,5 @@
   </a>
   <a href="https://claude.ai/" target="_blank">
     <img src="https://img.shields.io/badge/Claude_Code-CC785C?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-  </a>
-</p>
-
-
-<p align="center">
-  <b>LinkedIn:</b>
-  <a href="https://www.linkedin.com/in/YOUR-USERNAME/" target="_blank">
-    LOGO_HERE
-    linkedin.com/in/YOUR-USERNAME
   </a>
 </p>
