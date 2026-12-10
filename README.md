@@ -7,7 +7,7 @@
 
 ---
 
-### Tech Stack & Skills
+### Tech Stack
 
 **Languages & Markup**
 <p align="left">
@@ -52,5 +52,14 @@
   </a>
   <a href="https://claude.ai/" target="_blank">
     <img src="https://img.shields.io/badge/Claude_Code-CC785C?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+  </a>
+</p>
+
+
+<p align="center">
+  <b>LinkedIn:</b>
+  <a href="https://www.linkedin.com/in/YOUR-USERNAME/" target="_blank">
+    LOGO_HERE
+    linkedin.com/in/YOUR-USERNAME
   </a>
 </p>
