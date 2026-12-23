@@ -1,5 +1,10 @@
 <h1 align="center">Hi, I'm Ilia Gegeshidze</h1>
+
 <h3 align="center">Front-End Developer & Aspiring Full-Stack / AI Engineer from Georgia</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=IliaGegeshidze&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
 <p align="center">
   Passionate about building scalable web applications, modern user interfaces, and exploring artificial intelligence. Always eager to learn, write clean code, and turn complex problems into elegant solutions.
